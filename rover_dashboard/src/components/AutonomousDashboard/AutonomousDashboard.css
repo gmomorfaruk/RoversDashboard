@@ -1,0 +1,122 @@
+/* Ensure the root container takes full viewport height */
+.container-fluid.vh-100 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Ensure row takes full height */
+.row.h-100 {
+  flex: 1;
+  display: flex;
+}
+
+/* Ensure columns stretch correctly */
+.col-md-3,
+.col-md-4,
+.col-md-5 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Map container styling */
+.map-container {
+  width: 100%;
+  height: 100%;
+  min-height: 750px; /* Fallback for smaller screens */
+}
+
+/* Card body for map */
+.map-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Temperature graph and 3D view card bodies */
+.temp-graph-card-body,
+.three-d-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Camera feed boxes */
+.camera-feed-box {
+  background: #333;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* Styling for the button panel to reduce height */
+.button-panel {
+  padding: 0.25rem; /* Reduced padding to decrease height */
+  height: 30px; /* Set a specific height for the panel */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Adjust button sizes to fit smaller panel */
+.button-panel .btn-sm {
+  padding: 0.2rem 0.5rem; /* Smaller padding for buttons */
+  font-size: 0.8rem; /* Slightly smaller font size */
+  line-height: 1.2; /* Adjust line height */
+}
+
+/* Ensure indicators remain proportionate */
+.button-panel .indicator {
+  width: 8px; /* Slightly smaller indicator */
+  height: 8px;
+  margin: 0 0.25rem; /* Adjust spacing */
+}
+
+/* Indicator styling for autonomous/manual mode */
+.indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #555;
+  display: inline-block;
+}
+
+.indicator.autonomous-active {
+  background: #28a745;
+}
+
+.indicator.manual-active {
+  background: #28a745;
+}
+
+/* Loading icon animation */
+.loading-icon {
+  font-size: 2rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Ensure cards don't collapse */
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex: 1;
+}
+
+/* Prevent overflow issues */
+.overflow-auto {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
